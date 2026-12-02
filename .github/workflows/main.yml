@@ -25,7 +25,7 @@ jobs:
       - name: Unzip project
         run: |
           mkdir -p project_src
-          unzip -o *.zip -d project_src
+          unzip -o daily-achievements-icon.zip -d project_src
 
       - name: Build Debug APK
         run: |
